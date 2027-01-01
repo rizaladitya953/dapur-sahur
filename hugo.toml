@@ -1,0 +1,8 @@
+baseURL="https://dapur-sahur.netlify.app/"
+title="Dapur Sahur — Menu Sahur & Buka Puasa Ramadan"
+languageCode="id-id"
+[params]
+description="Dapur sahur keluarga: lauk awet, sambal stok, dan menu anak saat puasa."
+accent="#a21caf"
+[markup.goldmark.renderer]
+unsafe=true
